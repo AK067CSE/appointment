@@ -236,7 +236,7 @@ class BookAppointmentTool(BookingTool):
         email: str, 
         mobile_number: str
     ) -> Dict[str, Any]:
-        """Wander.txt Pattern: Always validate inputs before API call"""
+        """ Always validate inputs before API call"""
         print(f"📅 BookAppointmentTool called")
         print(f"   👤 Guest: {guest_name}")
         print(f"   📧 Email: {email}")
